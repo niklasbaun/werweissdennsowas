@@ -41,7 +41,8 @@ src/
     dateUtils.js          Today's question ID, date text, score period keys
     groups.js             Group functions: create, join, leave, load
 tools/
-  extract.mjs             Turns calendar page scans into question JSON
+  extract.mjs             Reads questions from the photos into questions.json
+  rename-scans.mjs        Sorts calendar photos and names them by date
   seed.js                 Uploads questions to Firestore
   backfill-scores.js      One-time fill of per-period scores from past answers
   remove-emails.js        One-time removal of stored email addresses from user documents
@@ -114,35 +115,52 @@ It recalculates every user's `scores` map from their correct answers, so it is s
 
 ## Adding questions
 
-The questions come from a printed German quiz calendar. Each page has the question on the front and the answer with an explanation on the back.
+The questions come from a printed German quiz calendar (2027). Each page has the question on the front and the answer with an explanation on the back. There is one page per weekday; Saturday and Sunday share one page. Its question is used on Saturday, and Sunday has no question.
 
-### 1. Extract questions from scans
-
-Put the scans in `tools/scans/`, named `YYYY-MM-DD_front.jpg` and `YYYY-MM-DD_back.jpg`. Then create `tools/.env` with the settings for an OpenAI-compatible API that has a vision model:
+All commands run in `tools/`, which needs a `.env` file:
 
 ```
-BASE_URL=https://your-endpoint/v1
+BASE_URL=https://chat-ai.academiccloud.de/v1
 API_KEY=...
-MODEL=...
+MODEL=qwen3.5-397b-a17b
+ARTIFACT_ID=default-app
 ```
 
-Then run:
+`MODEL` must accept images. The `/models` endpoint lists each model's input types.
+
+### 1. Photograph and sort
+
+Photograph every page of a month in calendar order, front first, then back. Put the photos in a folder whose name starts with the month number, such as `01_Jan`. Then copy them into `tools/scans/` with names by date:
 
 ```bash
-cd tools
-node --env-file=.env extract.mjs
+node rename-scans.mjs "C:/.../WWDS/01_Jan" 2027 --dry   # show which photo becomes which date
+node rename-scans.mjs "C:/.../WWDS/01_Jan" 2027
 ```
 
-The script sends both sides of each page to the model and checks the JSON that comes back. Entries with missing fields, an invalid answer key or unreadable parts (`??`) are marked `needsReview`. Check and fix those entries by hand before uploading.
+The order comes from the capture time at the start of each phone filename. The script stops without copying if the number of photos is not exactly two per page. The originals are not changed, and `scans/manifest.json` records which photo became which date.
 
-### 2. Upload to Firestore
-
-Put a Firebase service account key in `tools/serviceAccountKey.json` and the reviewed questions in `tools/questions.json`. Then run:
+### 2. Extract the questions
 
 ```bash
-cd tools
-node seed.js --dry   # show how many questions would be written
-node seed.js         # upload
+node --env-file=.env extract.mjs --limit=1   # test with one page
+node --env-file=.env extract.mjs             # all new pages
+```
+
+The model reads both sides of each page into `questions.json`. A page is marked `needsReview` when:
+
+- a field is missing or unreadable (`??`),
+- the day printed on the front is not the expected date, or the category differs between front and back, which means the photos are out of order,
+- the answer text on the back does not match the correct option.
+
+Fix those entries by hand and delete their `needsReview` field. Later runs only read new pages and pages still marked `needsReview`. `--redo` reads every page again and overwrites your fixes.
+
+### 3. Upload to Firestore
+
+Put a Firebase service account key in `tools/serviceAccountKey.json`, then run:
+
+```bash
+node --env-file=.env seed.js --dry   # show how many questions would be written
+node --env-file=.env seed.js         # upload
 ```
 
 Entries still marked `needsReview` are skipped. Writes are batched, 400 per batch.

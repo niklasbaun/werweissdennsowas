@@ -1,0 +1,449 @@
+[
+  {
+    "id": "2027-01-01",
+    "dates": [
+      "2027-01-01"
+    ],
+    "data": {
+      "category": "Mann im Mond",
+      "questionText": "Wer sich an der Landestelle der Apollo-11-Mission auf dem Mond befindet, ...?",
+      "options": {
+        "a": "kommt aus einem Handstand nicht von allein zurück auf die Füße",
+        "b": "sieht die Erde nie auf- oder untergehen",
+        "c": "kann mit Atemluft gefüllte Ballons wie Heliumballons steigen lassen"
+      },
+      "correctAnswer": "b",
+      "explanation": "Als die Besatzung der NASA-Mission „Apollo 8“ 1968 den Mond umrundete, konnte sie erstmals beobachten, wie die Erde über dem Horizont aufging. Dieser Anblick war nur möglich, da sich die Raumkapsel über den Mond hinwegbewegte. Der Mond selbst umläuft die Erde in einer gebundenen Rotation, das heißt, er zeigt immer mit derselben Seite zu ihr. Von dort aus gesehen, wo Neil Armstrong und Buzz Aldrin während der Apollo-11-Mission 1969 erstmals den Mond betraten, steht die Erde folglich immer am Himmel, ohne jemals auf- oder unterzugehen."
+    }
+  },
+  {
+    "id": "2027-01-02",
+    "dates": [
+      "2027-01-02",
+      "2027-01-03"
+    ],
+    "data": {
+      "category": "Fremdwörter",
+      "questionText": "Der Ausdruck „Banause“ stammt aus dem antiken Griechenland und bezeichnete ursprünglich ...?",
+      "options": {
+        "a": "jemanden, der in einen Kuhfladen getreten war",
+        "b": "eine Person, der das Essen angebrannt war",
+        "c": "Menschen, die körperliche Arbeit verrichteten"
+      },
+      "correctAnswer": "c",
+      "explanation": "Der Begriff „Banause“ oder „Kunstbanause“ bezeichnet heute eine ungebildete Person, der das Verständnis für Kunst fehlt. Ursprünglich bedeutete das griechische Wort „banausos“, der am Ofen Arbeitende“ und bezog sich auf Handwerker. Im antiken Griechenland erweiterte sich die Bedeutung auf alle, die körperliche Arbeit verrichteten wie Handwerker, Händler, Bauern und Künstler, die praktische Künste ausübten. Diese Tätigkeiten wurden abgewertet, da sie nicht geistiger Natur waren und auf Erwerb ausgerichtet waren. Für den griechischen Philosophen Aristoteles war Lohnarbeit das Gegenteil von Bildung, weshalb er schwere körperliche Arbeit in der Erziehung ablehnte. In Sparta war handwerkliche Erwerbstätigkeit sogar völlig verboten."
+    }
+  },
+  {
+    "id": "2027-01-04",
+    "dates": [
+      "2027-01-04"
+    ],
+    "data": {
+      "category": "?",
+      "questionText": "Der Vorname der Sängerin Kylie Minogue ...?",
+      "options": {
+        "a": "ist ein umgangssprachliches Wort für den Nachwuchs von Wallabys",
+        "b": "bezeichnet ein bumerangähnliches australisches Wurfholz",
+        "c": "bedeutet im Indonesischen „Entfesslerin des Tanzfiebers“"
+      },
+      "correctAnswer": "b",
+      "explanation": "Die australische Popsängerin Kylie Minogue hat den weiblichen Vornamen „Kylie“ weltweit populär gemacht. Tatsächlich liegen die Wurzeln dieses Namens auch in Australien, genauer gesagt beim Volk der Noongar, einem indigenen Stamm. In der Sprache der Noongar bedeutet „kylie“ „gebogen“ und bezeichnet ein Wurfholz, ähnlich einem Bumerang, das von den Stammesmitgliedern zum Jagen von Vögeln und auch zum Graben verwendet wurde."
+    }
+  },
+  {
+    "id": "2027-01-05",
+    "dates": [
+      "2027-01-05"
+    ],
+    "data": {
+      "category": "Tierisch tierisch",
+      "questionText": "Französische Forschende fanden 2024 heraus, dass Hühner ...?",
+      "options": {
+        "a": "häufiger blinzeln, wenn ein Hahn in der Nähe ist",
+        "b": "bei negativen Emotionen stark erröten",
+        "c": "ihr Geschäft vorzugsweise zu zweit verrichten"
+      },
+      "correctAnswer": "b",
+      "explanation": "Ein Forschungsteam des französischen Instituts für Landwirtschaft, Ernährung und Umwelt hat 2024 über drei Wochen Hühner der Art Sussex beobachtet und anschließend über 18.000 Fotos ausgewertet. Dabei bemerkten die Forschenden, dass die Gesichter der Hühner im Ruhezustand eine vergleichsweise helle Färbung hatten, bei unterschiedlichen Emotionen aber verschieden stark erröteten – etwa beim Picken von Futter nur leicht. Waren die Hühner allerdings eher negativen Emotionen ausgesetzt, wie zum Beispiel beim Einfangen durch Menschen, färbte sich die Gesichtshaut der Hühner tiefrot. Die Rötung kann künftig als Indikator für das Wohlergehen der Tiere genutzt werden."
+    }
+  },
+  {
+    "id": "2027-01-06",
+    "dates": [
+      "2027-01-06"
+    ],
+    "data": {
+      "category": "Unser Körper",
+      "questionText": "Dass unser Gehirn seit Generationen immer größer wird, kann kalifornischen Neurologen zufolge langfristig dazu führen, dass ...?",
+      "options": {
+        "a": "das Risiko altersbedingter Krankheiten wie Demenz reduziert wird",
+        "b": "wir häufiger Albträume haben",
+        "c": "wir seltener unter Kopfschmerzen leiden"
+      },
+      "correctAnswer": "a",
+      "explanation": "Das menschliche Gehirn wird immer größer. Das offenbarte eine kalifornische Studie 2024, die Gehirndaten von über 5.000 Personen von 1999 bis 2019 untersucht hatte. Menschen, die in den 1960er-Jahren geboren wurden, hatten ein um fast sieben Prozent größeres Denkorgan als 30 Jahre zuvor Geborene. Die zusätzliche Gehirnmasse habe laut den Forschenden soziokulturelle und gesundheitliche Gründe, könne zudem als eine Art Reserve vor altersbedingtem Hirnabbau dienen und so vor Gehirnerkrankungen schützen."
+    }
+  },
+  {
+    "id": "2027-01-07",
+    "dates": [
+      "2027-01-07"
+    ],
+    "data": {
+      "category": "Trick 17",
+      "questionText": "Um neu gekaufte Blumenerde bedenkenlos für den Innenbereich zu verwenden, sollte sie ...?",
+      "options": {
+        "a": "mit 50 Milliliter Kokoswasser pro Kilogramm Erde vermischt werden",
+        "b": "zunächst drei Tage lang draußen im geöffneten Sack gelagert werden",
+        "c": "für 30 Minuten im Backofen erhitzt werden"
+      },
+      "correctAnswer": "c",
+      "explanation": "Gekaufte Blumenerde ist in den meisten Fällen rein und sauber, doch sie kann auch durch Schimmelpilze oder Schädlinge wie zum Beispiel Trauermücken verunreinigt sein. Um Blumenerde bedenkenlos verwenden zu können, kann sie im Backofen bei 120 bis 150 Grad Celsius für 30 Minuten erhitzt werden. So werden potenzielle Schädlinge abgetötet und die sterilisierte Erde ist bereit für die Verwendung."
+    }
+  },
+  {
+    "id": "2027-01-08",
+    "dates": [
+      "2027-01-08"
+    ],
+    "data": {
+      "category": "Freizeit",
+      "questionText": "Laut einer aktuellen Studie ist die Luft in Kletterhallen häufig ähnlich stark verschmutzt wie an einer stark befahrenen Straße, weil ...?",
+      "options": {
+        "a": "die Beschichtung der Kletterwände mit der Zeit abblättert",
+        "b": "die Sportmatten Weichmacher enthalten, die austreten",
+        "c": "das Gummi der Sohlen von Kletterschuhen abgerieben wird"
+      },
+      "correctAnswer": "c",
+      "explanation": "Neben Magnesiumcarbonat für die Hände werden beim Klettern spezielle Schuhe verwendet, die mit glatten, weichen Gummisohlen ausgestattet sind, um sowohl auf kleinen Tritten als auch auf glatten Flächen die nötige Reibung zu erreichen. Eine Studie eines Forschungsteams aus der Schweiz und Österreich kam 2024 zu dem Schluss, dass der Abrieb dieser Schuhe in vielen Hallen zu einer ähnlichen Luftverschmutzung wie an einer stark befahrenen Straße führt. Die Forschenden empfehlen daher häufigere Reinigungen und das Aufstellen von Luftfiltern."
+    }
+  },
+  {
+    "id": "2027-01-09",
+    "dates": [
+      "2027-01-09",
+      "2027-01-10"
+    ],
+    "data": {
+      "category": "Damals",
+      "questionText": "„Studentenfutter“ war im 17. Jahrhundert zunächst eine Mischung aus Rosinen und Mandeln und unter Studenten beliebt, weil ...?",
+      "options": {
+        "a": "sie die Mandeln untereinander als Zahlungsmittel nutzten",
+        "b": "es als Mittel gegen einen Kater galt",
+        "c": "es gängig war, dieses auf den Abschlussfeiern wie Konfetti zu werfen"
+      },
+      "correctAnswer": "b",
+      "explanation": "„Studentenfutter“ bezeichnete im 17. Jahrhundert zunächst eine Mischung aus Mandeln und Rosinen, die vor allem bessergestellten Kreisen zugänglich war. Das Studentenfutter, auch Studentenhaber, Studentenmarcipan oder Pfaffenfutter genannt, war unter deutschen Gymnasiasten und Studenten verbreitet, weil diese irrtümlich annahmen, dass die Mischung aus Mandeln und Rosinen gegen einen Alkoholrausch oder Kater helfe. Ähnliche Nussmischungen, teilweise mit Gewürzen oder Samen versehen, wurden zu dieser Zeit auch bei Erkrankungen zur Stärkung verabreicht."
+    }
+  },
+  {
+    "id": "2027-01-11",
+    "dates": [
+      "2027-01-11"
+    ],
+    "data": {
+      "category": "?",
+      "questionText": "Nach über 62 Jahren wurde im März 2024 in Deutschland das letzte Mal ...?",
+      "options": {
+        "a": "ein Inlandsbrief der Deutschen Post per Flugzeug befördert",
+        "b": "eine öffentliche Telefonzelle repariert",
+        "c": "eine Nachricht im Bundeskanzleramt per Rohrpost verschickt"
+      },
+      "correctAnswer": "a",
+      "explanation": "In der Nacht auf den 28. März 2024 hob ein Flugzeug von Berlin nach Stuttgart ab und beendete damit die Ära der Brief-Nachtflüge, die seit September 1961 Briefe der Deutschen Post per Inlandsflug transportierten. Über 62 Jahre lang wurde an den Brief-Transportflugzeugen festgehalten, um der gesetzlichen Verpflichtung nachzukommen, 80 Prozent der eingeworfenen Briefe am nächsten Werktag zuzustellen. Weil das veraltete Postgesetz aber reformiert wurde und um ihren CO2-Ausstoß zu reduzieren, entschied sich die Deutsche Post, die Inlandsflüge einzustellen."
+    }
+  },
+  {
+    "id": "2027-01-12",
+    "dates": [
+      "2027-01-12"
+    ],
+    "data": {
+      "category": "Tierisch tierisch",
+      "questionText": "Kehren Japanmeisen-Eltern nach der Futtersuche gleichzeitig zu ihrem Nachwuchs zurück, ...?",
+      "options": {
+        "a": "frisst der Meisenvater seine Beute einfach selbst auf",
+        "b": "bestimmen die Küken, wer als Erstes ins Nest darf",
+        "c": "signalisiert ein Elternteil dem anderen den Vortritt"
+      },
+      "correctAnswer": "c",
+      "explanation": "Für die Aufzucht ihres Nachwuchses bevorzugt die Japanmeise Bruthöhlen in Bäumen oder ähnlich geschützte Strukturen wie Mauerwerke oder Nistkästen. Da die Eingänge dieser Nistplätze in der Regel nicht besonders groß sind, kann es zu ungewollten Rempeleien kommen, wenn beide Elternteile gleichzeitig von der Futtersuche zu ihren Jungen zurückkehren. Beobachtungen von Forschenden der Universität Tokio kamen im März 2024 zu der Erkenntnis, dass die Eltern sich durch schnelle Flügelschläge signalisieren, wer den Nistplatz zuerst betritt. Dabei landen die Meisen auf verschiedenen Ästen, wobei meist das Weibchen ihrem Partner den Vortritt signalisiert."
+    }
+  },
+  {
+    "id": "2027-01-13",
+    "dates": [
+      "2027-01-13"
+    ],
+    "data": {
+      "category": "Unser Körper",
+      "questionText": "Wenn das in Pfefferminzöl enthaltene Menthol am Kopf äußerlich angewendet wird, ...?",
+      "options": {
+        "a": "erhöht sich an dieser Stelle die Lichtempfindlichkeit der Haut",
+        "b": "entfaltet es dort eine ähnliche Wirkung wie Schmerzmittel",
+        "c": "schüttet das Belohnungszentrum im Gehirn Serotonin aus"
+      },
+      "correctAnswer": "b",
+      "explanation": "Kieler Wissenschaftler verglichen bereits Mitte der 1990er-Jahre bei 164 einzelnen Kopfschmerzepisoden erwachsener Probanden die Wirksamkeit 10-prozentiger Pfefferminzöllösung gegenüber herkömmlichen Schmerzmitteln wie Paracetamol. Dabei stellte sich heraus, dass sich bereits 15 Minuten nach dem Auftragen des Öls auf Schläfen und Stirn Spannungskopfschmerzen signifikant reduzierten. Grund dafür ist das im Öl enthaltene Menthol, das auch in geringer Konzentration Kälte- und Druckrezeptoren anregt und eine lokal betäubende Wirkung entfaltet. Dadurch kann Pfefferminzöl tatsächlich so wirksam sein wie herkömmliches Schmerzmittel."
+    }
+  },
+  {
+    "id": "2027-01-14",
+    "dates": [
+      "2027-01-14"
+    ],
+    "data": {
+      "category": "Trick 17",
+      "questionText": "Mithilfe von Kerzenwachs ...?",
+      "options": {
+        "a": "kann Bernstein auf seine Echtheit getestet werden",
+        "b": "können Bananen länger frisch bleiben",
+        "c": "kann ein abgebrochener Schlüssel aus dem Schloss entfernt werden"
+      },
+      "correctAnswer": "b",
+      "explanation": "Der Reifungsprozess von Früchten wie Bananen wird von Reifehormonen wie Ethylen bestimmt, das am Stielende austritt. Damit die Bananen länger frisch bleiben und um die weitere Reifung zu verlangsamen, wird das Bananenende in geschmolzenes Kerzenwachs getaucht. Dadurch kann das Ethylen nicht mehr austreten und die Bananen bleiben länger frisch."
+    }
+  },
+  {
+    "id": "2027-01-15",
+    "dates": [
+      "2027-01-15"
+    ],
+    "data": {
+      "category": "Straßenverkehr",
+      "questionText": "Ein Kfz-Kennzeichen, auf dem oberhalb der Landesplakette der Buchstabe „W“ aufgeprägt ist, ...?",
+      "options": {
+        "a": "kennzeichnet Wohnwagen von Dauercampern",
+        "b": "gestattet das Befahren von Wald- und Feldwegen",
+        "c": "darf abwechselnd für zwei Fahrzeuge gleicher Klasse verwendet werden"
+      },
+      "correctAnswer": "c",
+      "explanation": "Mit einem Sonderkennzeichen, auf dem der Buchstabe „W“ (für „Wechselkennzeichen“) oberhalb der Landesplakette aufgeprägt ist, können Fahrzeuge der Klassen M1, also Kraftfahrzeuge mit bis zu acht Sitzen, L, worunter zum Beispiel Krafträder fallen, und O1, also Anhänger bis 750 Kilogramm zulässiger Gesamtmasse, ausgestattet werden. Das Besondere an diesem aus zwei Teilen bestehenden Kennzeichen ist, dass damit zwei Fahrzeuge gleicher Klasse betrieben werden dürfen. Beide erhalten dabei jeweils einen fahrzeugbezogenen Kennzeichenteil. Auf öffentlichem Grund darf immer nur das Fahrzeug gefahren und abgestellt werden, das auch den gemeinsamen Kennzeichenteil trägt."
+    }
+  },
+  {
+    "id": "2027-01-16",
+    "dates": [
+      "2027-01-16",
+      "2027-01-17"
+    ],
+    "data": {
+      "category": "Italien",
+      "questionText": "Um die Plantagen und Gärten der italienischen Mittelmeerinsel Alicudi zu schützen, wurde im April 2024 beschlossen, ...?",
+      "options": {
+        "a": "dreißig „Plantagen-Bodyguards“ anzustellen",
+        "b": "Touristen die Einfuhr von Proviant zu verbieten",
+        "c": "einen Großteil der Inselziegen zu verschenken"
+      },
+      "correctAnswer": "c",
+      "explanation": "Die kleine italienische Mittelmeerinsel Alicudi liegt nördlich von Sizilien und beheimatet nur etwa 100 Einwohner. In den vergangenen Jahren hat sich dort die Anzahl der Ziegen auf 600 erhöht, die sich vermehrt an den Plantagen und Gärten der Inselbewohner zu schaffen machen. Um die bepflanzten Anlagen zu schützen, beschloss der Bürgermeister daher im April 2024, einen Großteil der Ziegen einfach zu verschenken. Jeder sei demnach eingeladen, eine Ziege kostenlos mitzunehmen, muss diese aber selbstständig fangen und von der Insel bringen."
+    }
+  },
+  {
+    "id": "2027-01-18",
+    "dates": [
+      "2027-01-18"
+    ],
+    "data": {
+      "category": "?",
+      "questionText": "Wer „Boz“ und „Phiz“ vor sich hat, ...?",
+      "options": {
+        "a": "betrachtet die Kronjuwelen von König Charles III.",
+        "b": "hält illustrierte Erstausgaben von Charles Dickens in der Hand",
+        "c": "steht vor der Wahl zwischen breiten und schmalen Hemdkragen"
+      },
+      "correctAnswer": "b",
+      "explanation": "Das Pseudonym „Boz“ geht auf die Buchfigur Moses im Roman „The Vicar of Wakefield“ von Oliver Goldsmith zurück. Charles Dickens machte daraus einen Spitznamen für seinen Bruder Augustus, wobei aus „Moses“ zunächst „Boses“ wurde, was sich schließlich zu „Boz“ verkürzte. Später nutzte Dickens das Pseudonym als Autor selbst, während sein Illustrator Hablot Knight Browne den Alias „Phiz“ wählte. Unter diesen Namen entstanden zehn illustrierte Romane, darunter der Klassiker „David Copperfield“."
+    }
+  },
+  {
+    "id": "2027-01-19",
+    "dates": [
+      "2027-01-19"
+    ],
+    "data": {
+      "category": "Tierisch tierisch",
+      "questionText": "Die Landschnecke „Phuphania crossei“, die zum „Internationalen Weichtier des Jahres 2024“ gewählt wurde, ...?",
+      "options": {
+        "a": "spinnt seidenähnliche Fäden zur Orientierung",
+        "b": "besitzt ein Schneckenhaus mit einem Eingang und zwei Ausgängen",
+        "c": "strahlt konstant grünes Licht aus"
+      },
+      "correctAnswer": "c",
+      "explanation": "Die kleine, luftatmende Landschnecke „Phuphania crossei“ aus Thailand wurde bei einer öffentlichen Online-Abstimmung, organisiert von der Senckenberg Gesellschaft für Naturforschung in Frankfurt am Main, zum „Internationalen Weichtier des Jahres 2024“ gewählt. „Phuphania crossei“ produziert fortwährend biolumineszentes Licht, das heißt, sie strahlt konstant ein grünliches Licht aus wie ein lebender Leuchtstab. Produziert wird das Licht von Leuchtzellen im Fuß und im Mantel der Schnecke. Laut Forschenden gibt es mehrere Weichtiere, die leuchten können, wie zum Beispiel Tintenfische oder Nacktschnecken. Allerdings leben die meisten Arten mit dieser Eigenschaft im Meer."
+    }
+  },
+  {
+    "id": "2027-01-20",
+    "dates": [
+      "2027-01-20"
+    ],
+    "data": {
+      "category": "Wie ticken wir?",
+      "questionText": "In welchem Zusammenhang wird in der Psychologie zwischen den Typen „Orchidee“ und „Löwenzahn“ unterschieden?",
+      "options": {
+        "a": "Wirkung von Rabatt-Aktionen auf das Kaufverhalten von Kunden",
+        "b": "Einfluss des sozialen Umfelds auf die Entwicklung von Kindern",
+        "c": "Neigung von Angestellten, Aufgaben aufzuschieben"
+      },
+      "correctAnswer": "b",
+      "explanation": "2005 übertrugen die US-amerikanischen Wissenschaftler Bruce Ellis und Thomas Boyce den schwedischen Ausdruck „maskrosbarn“ auf ihre Erkenntnisse in der Entwicklungspsychologie. Der Begriff bedeutet „Löwenzahn-Kind“ und bezeichnet psychisch besonders widerstandsfähige Kinder mit der Veranlagung, selbst unter widrigen Umständen zu gedeihen. Als Pendant dient die Wortschöpfung „orkidebarn“ für „Orchideen-Kinder“, deren Entfaltung stärker von äußeren Einflüssen wie Zuwendung und Förderung abhängt."
+    }
+  },
+  {
+    "id": "2027-01-21",
+    "dates": [
+      "2027-01-21"
+    ],
+    "data": {
+      "category": "Trick 17",
+      "questionText": "Womit lässt sich nach dem Blondieren ein ungewollter Orangestich aus den Haaren entfernen?",
+      "options": {
+        "a": "Vitamin-C-Pulver",
+        "b": "Matcha-Tee",
+        "c": "Malzbier"
+      },
+      "correctAnswer": "a",
+      "explanation": "Um einen unerwünschten Orangestich bei blondierten Haaren selbst zu entfernen, eignet sich handelsübliches Vitamin C als Pulver oder in Tablettenform. Dazu werden 50 Milligramm des Pulvers oder der zerstoßenen Tabletten und 50 Milliliter Shampoo zu einer Paste gemischt und auf die Haare aufgetragen. Vitamin C besitzt aufhellende Eigenschaften und kann somit rötliche Pigmente des Orangestichs neutralisieren. Die Einwirkzeit beträgt 5 bis 30 Minuten, je nach Intensität des Orangestichs. Die Mischung danach mit klarem Wasser ausspülen."
+    }
+  },
+  {
+    "id": "2027-01-22",
+    "dates": [
+      "2027-01-22"
+    ],
+    "data": {
+      "category": "Berufe",
+      "questionText": "Wo wird ein „Kofferdam“ verwendet?",
+      "options": {
+        "a": "in Zahnarztpraxen, um den Arbeitsbereich im Mund trocken zu halten",
+        "b": "in Weinkellern, wenn Weinfässer umgelagert werden",
+        "c": "in Nähstuben, wenn Wachs auf die Fingerkuppen aufgetragen wird"
+      },
+      "correctAnswer": "a",
+      "explanation": "Der New Yorker Sanford Christie Barnum führte 1864 den Kofferdam ein. Der Begriff entstammt dem Wasserbau und bezeichnet ein Gehäuse, das in ein Gewässer gebaut wird, um einen Bereich zu entwässern und eine trockene Arbeitsumgebung zu schaffen. Der Kofferdam des Zahnarztes Barnum ist ein elastisches Latextuch und dient dazu, mit einem Loch einen Zahn zur Behandlung vom restlichen Mundraum und Speichel abzuschirmen. Trotz Absauganlagen findet der Kofferdam weiterhin Verwendung, da er zum Beispiel das Einatmen von Fremdkörpern bei der Behandlung verhindert."
+    }
+  },
+  {
+    "id": "2027-01-23",
+    "dates": [
+      "2027-01-23",
+      "2027-01-24"
+    ],
+    "data": {
+      "category": "Andere Länder, andere Sitten",
+      "questionText": "In vielen indischen Bundesstaaten haben Rinder ...?",
+      "options": {
+        "a": "einen eigenen Personalausweis mit Foto",
+        "b": "Anrecht auf eine staatlich finanzierte, wöchentliche Hufpflege",
+        "c": "für sich und ihre Kälber Spielplätze mit Balancierwippen"
+      },
+      "correctAnswer": "a",
+      "explanation": "Um den Schmuggel von Rindern ins benachbarte Bangladesch zu bekämpfen, erhalten Kühe in den grenznahen indischen Bundesstaaten Jharkhand und Westbengalen seit 2014 sowohl einen Ohrchip als auch einen eigenen Ausweis. Seit 2017 wird dieses Projekt auf die rund 88 Millionen Rinder in ganz Indien ausgeweitet. Der Personalausweis für Kühe, die sogenannte Pashu-Aadhaar-Karte, umfasst eine 12-stellige Identifikationsnummer, Daten zum Rind sowie ein Foto. Die landesweite Erfassung sorgt für ein besseres Gesundheits-Tracking und damit für höhere Milcherträge."
+    }
+  },
+  {
+    "id": "2027-01-25",
+    "dates": [
+      "2027-01-25"
+    ],
+    "data": {
+      "category": "?",
+      "questionText": "Als eine Frau bei einem Dinner dem damaligen US-Vizepräsident Calvin Coolidge erzählte, sie hätte gewettet, mehr als drei Worte aus ihm herauszubekommen, ...?",
+      "options": {
+        "a": "benutzte er den ganzen Abend nur noch Gebärdensprache",
+        "b": "versteckte er sich in einer Besenkammer, bis sie die Party verließ",
+        "c": "antwortete er: „Sie verlieren.“"
+      },
+      "correctAnswer": "c",
+      "explanation": "Bevor Calvin Coolidge 1923 nach dem Tod seines Vorgängers Warren G. Harding das Präsidentenamt übernahm, war er Vizepräsident der Vereinigten Staaten. Sein ruhiges Auftreten und sein wortkarges Naturell brachten ihm in Washington, D.C. schnell den Spitznamen „Silent Cal“, zu Deutsch „Stiller Cal“, ein. Als eine Frau Calvin Coolidge bei einer Dinnerparty erzählte, sie hätte gewettet, mehr als drei Worte aus ihm rauszubekommen, antwortete der Vizepräsident knapp: „You lose.“ – „Sie verlieren.“"
+    }
+  },
+  {
+    "id": "2027-01-26",
+    "dates": [
+      "2027-01-26"
+    ],
+    "data": {
+      "category": "Natur",
+      "questionText": "Ein sogenannter Achselbart wächst bei ...?",
+      "options": {
+        "a": "Laubbäumen am Übergang von Stiel zu Blatt",
+        "b": "Seepferdchen an der Außenkante der Rückenflosse",
+        "c": "Moospflanzen, die sich durch hängende Ausläufer vermehren"
+      },
+      "correctAnswer": "a",
+      "explanation": "Nicht nur der Mensch hat Achseln, auch der Bereich, bei dem die Sprossachse einer Pflanze in das Blatt oder den Blattstiel übergeht, wird als Blattachse oder Nervenachsel bezeichnet. Manche Laubbäume, darunter verschiedene Lindenarten, weisen an der Blattachsel feine Härchen auf, sogenannte Achselbärte. Diese behaarten Bereiche, auch Domatien genannt, werden ausgebildet, um bestimmten Insekten wie Milben eine Behausung zu bieten."
+    }
+  },
+  {
+    "id": "2027-01-27",
+    "dates": [
+      "2027-01-27"
+    ],
+    "data": {
+      "category": "Gesundheit!",
+      "questionText": "Beim sogenannten Holiday-Heart-Syndrom ...?",
+      "options": {
+        "a": "schlägt das Herz am Tag nach Alkoholexzessen unregelmäßig",
+        "b": "ruft eine Latex-Allergie herzförmige Hautrötungen hervor",
+        "c": "führt niedriger Blutdruck zu Ohrendruck wie beim Flugzeugstart"
+      },
+      "correctAnswer": "a",
+      "explanation": "Etwa vierzig Prozent der Männer und fünfundzwanzig Prozent der Frauen in Deutschland erleben mindestens einmal im Monat einen Alkoholrausch. Schlägt das Herz am Folgetag unregelmäßig, handelt es sich womöglich um das Holiday-Heart-Syndrom. Hierbei führt der übermäßige Konsum von Alkohol, insbesondere an Feiertagen und im Urlaub, zu vorübergehenden Vorhofflimmern. In den meisten Fällen beruhigt sich der unregelmäßige Herzschlag binnen zwölf bis vierundzwanzig Stunden von allein. Dennoch ist es medizinisch ratsam, den Alkoholkonsum einzuschränken, um bleibende Schäden zu vermeiden."
+    }
+  },
+  {
+    "id": "2027-01-28",
+    "dates": [
+      "2027-01-28"
+    ],
+    "data": {
+      "category": "Clever!",
+      "questionText": "Bei einem Mantel aus drapierter Wolle lassen sich Staub und lockere Schmutzrückstände entfernen mithilfe einer Bürste und ...?",
+      "options": {
+        "a": "eines Buttermessers mit feiner Zahnung",
+        "b": "einer alten, noch weichen Brotkrume",
+        "c": "eines trockenen Kaffeefilters"
+      },
+      "correctAnswer": "b",
+      "explanation": "Drap besteht aus festem Wollgewebe, welches nicht mit heißem Wasser gereinigt werden sollte, um ein Schrumpfen zu vermeiden. Für eine alternative Methode der Trockenreinigung kann altes Brot verwendet werden. Bei einem Mantel aus Drap wird die Brotkrume zunächst auf den Stoff gebröselt. Dann werden die Krümel sanft über den Stoff gerollt, bis sich Kugeln bilden. Die klebrige Textur der Krümel hilft, Schmutz und Rückstände aufzunehmen. Am Ende werden die Brotkugeln und letzten Krümel mit einer Bürste entfernt."
+    }
+  },
+  {
+    "id": "2027-01-29",
+    "dates": [
+      "2027-01-29"
+    ],
+    "data": {
+      "category": "Total genial",
+      "questionText": "Aus welchen drei Zutaten lässt sich ein kleiner, fluffiger Kuchen backen?",
+      "options": {
+        "a": "Sprühsahne, Wasser und Backerbsen",
+        "b": "Frischkäse, Eier und weiße Schokolade",
+        "c": "Orangensaft, Vanillinzucker und Weizenmehl"
+      },
+      "correctAnswer": "b",
+      "explanation": "Aus nur drei Zutaten lässt sich ein kleiner Kuchen zaubern! Benötigt werden: 3 Eier, 120 Gramm weiße Schokolade und 120 Gramm Frischkäse. Zuerst die Schokolade im Wasserbad schmelzen und das Eiweiß aufschlagen. Das Eigelb mit der Schokolade vermischen, den Frischkäse und Eischnee unterrühren und in eine Kuchenform geben. Diese auf ein Backblech stellen und darauf ein Viertelliter kochendes Wasser gießen, damit die Hitze schonend und gleichmäßig verteilt wird. Zum Schluss den Kuchen für 15 Minuten in den auf 170 Grad Celsius vorgeheizten Backofen stellen, die Hitze auf 160 Grad reduzieren und weitere 15 Minuten backen."
+    }
+  },
+  {
+    "id": "2027-01-30",
+    "dates": [
+      "2027-01-30",
+      "2027-01-31"
+    ],
+    "data": {
+      "category": "Kino",
+      "questionText": "Was unterscheidet einen 15/70-Film von anderen Kinofilm-Formaten wie zum Beispiel 35 mm?",
+      "options": {
+        "a": "Er eignet sich für Aufnahmen in Super-Zeitlupe.",
+        "b": "Er ist 15-mal lichtempfindlicher.",
+        "c": "Der Filmstreifen läuft horizontal durch die Kamera und den Projektor."
+      },
+      "correctAnswer": "c",
+      "explanation": "Das Kinofilm-Format mit der Bezeichnung 15/70 verwendet eine 70-Millimeter-Filmrolle, auf der jedes Einzelbild 15 Perforationslöcher breit ist. Zum Vergleich: Der meist verwendete 35-Millimeter-Film besitzt bis zu vier Löcher pro Einzelbild. Auch herkömmlicher 70-Millimeter-Film ist deutlich kleiner, denn er läuft vertikal durch Kamera und Projektor. Bei 15/70 hingegen, auch bekannt als IMAX-Format, läuft die Filmrolle horizontal. Dadurch ist der belichtete Ausschnitt circa achtmal größer als bei 35-Millimeter- und etwa dreieinhalbmal größer als herkömmlicher 70-Millimeter-Film."
+    }
+  }
+]
