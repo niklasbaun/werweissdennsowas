@@ -1,0 +1,63 @@
+rules_version = '2';
+
+// Paste into Firebase console → Firestore Database → Rules, then Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // This matches the specific path your App uses
+    match /artifacts/{artifactId}/public/data {
+
+      function signedIn() {
+        return request.auth != null;
+      }
+
+      // 1. Questions: Allow all logged-in users to read questions
+      match /questions/{questionId} {
+        allow read: if signedIn();
+        allow write: if false; // Only admins: tools/seed.js uses the Admin SDK, which bypasses rules
+      }
+
+      // 2. Answers: users vote once for themselves and read community stats
+      match /answers/{answerId} {
+        allow read: if signedIn();
+        // Only your own answer, with the ID "{questionId}_{uid}"; it cannot be changed afterwards
+        allow create: if signedIn()
+          && request.resource.data.userId == request.auth.uid
+          && answerId == request.resource.data.questionId + '_' + request.auth.uid;
+      }
+
+      // 3. Users: logged-in users can read the leaderboard
+      match /users/{userId} {
+        allow read: if signedIn();
+        // Only allow user to edit their OWN score/profile
+        allow write: if signedIn() && request.auth.uid == userId;
+      }
+
+      // 4. Groups, document ID = invite code
+      match /groups/{code} {
+        // Knowing the code is the invitation: anyone logged in can open a group by its code,
+        // but nobody can list groups to find codes.
+        allow get: if signedIn();
+        allow list: if false;
+
+        allow create: if signedIn()
+          && request.resource.data.keys().hasOnly(['name', 'createdBy', 'createdAt', 'members'])
+          && request.resource.data.name is string
+          && request.resource.data.name.size() > 0
+          && request.resource.data.name.size() <= 40
+          && request.resource.data.createdBy == request.auth.uid
+          && request.resource.data.members == [request.auth.uid];
+
+        // Members can only add or remove themselves; nothing else about a group can change
+        allow update: if signedIn()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members'])
+          && (
+            request.resource.data.members.toSet()
+              == resource.data.members.toSet().union([request.auth.uid].toSet())
+            || request.resource.data.members.toSet()
+              == resource.data.members.toSet().difference([request.auth.uid].toSet())
+          );
+      }
+    }
+  }
+}

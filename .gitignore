@@ -31,4 +31,7 @@ dist-ssr
 google-services.json
 GoogleService-Info.plist
 
-serviceAccountKey.json
+tools/serviceAccountKey.json
+.env
+tools/.env
+tools/scans/

@@ -9,13 +9,12 @@ import { useEffect, useState } from "react";
 
 function useAuth() {
     const [currentUser, setCurrentUser] = useState(null);
-    // FIXED: Added loading state
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
         const unsub = auth.onAuthStateChanged(user => {
             setCurrentUser(user);
-            setLoading(false); // FIXED: Stop loading once we know the status
+            setLoading(false);
         });
         return () => unsub();
     }, []);
@@ -23,11 +22,19 @@ function useAuth() {
     return { currentUser, loading };
 }
 
-// Protected Route Component
+// Protected Route Component (Redirects to Login if NOT logged in)
 const ProtectedRoute = ({ children }) => {
     const { currentUser, loading } = useAuth();
-    if (loading) return <div className="text-white p-10">Loading...</div>;
+    if (loading) return <div className="text-white p-10 min-h-screen bg-slate-950 flex items-center justify-center">Lade...</div>;
     if (!currentUser) return <Navigate to="/" replace />;
+    return children;
+};
+
+// NEW: Public Route Component (Redirects to Questions if ALREADY logged in)
+const PublicRoute = ({ children }) => {
+    const { currentUser, loading } = useAuth();
+    if (loading) return <div className="text-white p-10 min-h-screen bg-slate-950 flex items-center justify-center">Lade...</div>;
+    if (currentUser) return <Navigate to="/question" replace />;
     return children;
 };
 
@@ -35,11 +42,20 @@ function App() {
     return (
         <HashRouter>
             <Routes>
-                {/* Public Routes */}
-                <Route path="/" element={<LoginPage />} />
-                <Route path="/signup" element={<SignupPage />} />
+                {/* Public Routes - Wrapped to auto-redirect logged-in users */}
+                <Route path="/" element={
+                    <PublicRoute>
+                        <LoginPage />
+                    </PublicRoute>
+                } />
 
-                {/* Protected Routes */}
+                <Route path="/signup" element={
+                    <PublicRoute>
+                        <SignupPage />
+                    </PublicRoute>
+                } />
+
+                {/* Protected Routes - Kept exactly as you had them */}
                 <Route path="/question" element={
                     <ProtectedRoute>
                         <QuestionsPage />

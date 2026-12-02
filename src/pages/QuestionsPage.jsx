@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { doc, onSnapshot, setDoc, updateDoc, increment, serverTimestamp, collection, query, where } from 'firebase/firestore';
 import { db, ARTIFACT_ID, auth } from '../hooks/firebaseConfig.js';
+import { getTodayID, getTodayDateString, getPeriodKeys } from '../utils/dateUtils.js';
 
 function useAuth() {
     const [currentUser, setCurrentUser] = useState(null);
@@ -27,7 +28,7 @@ export default function QuestionsPage() {
     const [timeLeft, setTimeLeft] = useState("");
 
     // 1. Get Today's ID
-    const todayID = new Date().toISOString().split('T')[0];
+    const todayID = getTodayID();
 
     // --- NEW: COUNTDOWN LOGIC (Midnight GMT) ---
     useEffect(() => {
@@ -110,8 +111,13 @@ export default function QuestionsPage() {
         });
 
         if (isCorrect) {
+            // Total score plus the scores of this year, month and week (used by the leaderboard)
+            const keys = getPeriodKeys(todayID);
             await updateDoc(doc(db, 'artifacts', ARTIFACT_ID, 'public', 'data', 'users', currentUser.uid), {
-                score: increment(10)
+                score: increment(10),
+                [`scores.${keys.year}`]: increment(10),
+                [`scores.${keys.month}`]: increment(10),
+                [`scores.${keys.week}`]: increment(10)
             });
         }
     };
@@ -266,6 +272,7 @@ export default function QuestionsPage() {
                 <span className="inline-block px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-xs font-bold text-blue-400 uppercase tracking-wider mb-3">
                     Frage des Tages
                 </span>
+                <p className="text-sm text-slate-500 mb-2">{getTodayDateString()}</p>
                 <h1 className="text-2xl md:text-3xl font-bold text-white leading-tight">{question.questionText}</h1>
             </div>
 

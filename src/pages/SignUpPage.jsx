@@ -28,8 +28,8 @@ const SignupPage = () => {
 
             // 3. FIXED: Create User Document in Firestore (Required for Leaderboard/Score)
             await setDoc(doc(db, 'artifacts', ARTIFACT_ID, 'public', 'data', 'users', user.uid), {
+                // No email here: user documents are readable by other players (leaderboard)
                 displayName: name || user.email.split('@')[0],
-                email: user.email,
                 score: 0,
                 createdAt: new Date().toISOString()
             });

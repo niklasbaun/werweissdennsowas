@@ -8,6 +8,28 @@ import {
     reauthenticateWithCredential
 } from 'firebase/auth';
 import { LocalNotifications} from '@capacitor/local-notifications'
+import GroupsSection from '../components/GroupsSection.jsx';
+
+// Defined outside SettingsPage: a component defined inside would be recreated on
+// every render, remounting the page and clearing what the user has typed.
+function Layout({ children }) {
+    const navigate = useNavigate();
+    return (
+        <div className="min-h-screen w-full flex flex-col items-center pt-8 px-4 pb-10 bg-slate-950">
+            <div className="w-full max-w-lg flex justify-start mb-6">
+                <button
+                    onClick={() => navigate('/question')}
+                    className="flex items-center gap-2 text-sm font-bold text-slate-400 hover:text-white transition-colors bg-slate-900/50 hover:bg-slate-800 px-4 py-2 rounded-full border border-slate-700/50"
+                >
+                    <span>⬅</span> Zurück
+                </button>
+            </div>
+            <div className="w-full max-w-lg">
+                {children}
+            </div>
+        </div>
+    );
+}
 
 export default function SettingsPage() {
     const emailRef = useRef();
@@ -21,8 +43,6 @@ export default function SettingsPage() {
 
     const [notifsEnabled, setNotifsEnabled] = useState(false); // Placeholder state for notifications
     const [notifTime, setNotifTime] = useState('08:00'); // Placeholder state for notification time
-
-    const navigate = useNavigate();
 
     useEffect(() => {
         const savedToggle = localStorage.getItem('dailyquiz_notifs') === 'true';
@@ -156,28 +176,11 @@ export default function SettingsPage() {
         }
     };
 
-    // --- LAYOUT WRAPPER ---
-    const Layout = ({ children }) => (
-        <div className="min-h-screen w-full flex flex-col items-center pt-8 px-4 pb-10 bg-slate-950">
-            <div className="w-full max-w-lg flex justify-start mb-6">
-                <button
-                    onClick={() => navigate('/question')}
-                    className="flex items-center gap-2 text-sm font-bold text-slate-400 hover:text-white transition-colors bg-slate-900/50 hover:bg-slate-800 px-4 py-2 rounded-full border border-slate-700/50"
-                >
-                    <span>⬅</span> Zurück
-                </button>
-            </div>
-            <div className="w-full max-w-lg">
-                {children}
-            </div>
-        </div>
-    );
-
     return (
         <Layout>
             <div className="mb-6 text-center md:text-left">
                 <h1 className="text-2xl md:text-3xl font-bold text-white">Einstellungen</h1>
-                <p className="text-slate-400 mt-1">Verwalte dein Profil und Benachrichtigungen.</p>
+                <p className="text-slate-400 mt-1">Verwalte dein Profil, deine Gruppen und Benachrichtigungen.</p>
             </div>
 
             {/* ERROR / SUCCESS ALERTS */}
@@ -239,6 +242,8 @@ export default function SettingsPage() {
                     </button>
                 </div>
             </form>
+
+            <GroupsSection />
 
             {/* NOTIFICATIONS SECTION  */}
             <div className="bg-slate-800 border border-slate-700 rounded-2xl p-6 shadow-xl">
