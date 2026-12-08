@@ -10,7 +10,8 @@
 // - Phone filenames start with the capture time in milliseconds (13 digits);
 //   sorting by it gives the order the photos were taken in.
 // - Each page was photographed front first, then back.
-// - One page per weekday; Saturday and Sunday share one page.
+// - One page per weekday; Saturday and Sunday share one page. If a month ends on a
+//   Saturday, that page also holds Sunday the 1st, and belongs to the earlier month's folder.
 // The number of photos must be exactly 2 × the number of pages, otherwise nothing is copied.
 import fs from 'fs';
 import path from 'path';
@@ -40,12 +41,11 @@ function monthPages() {
     for (let day = 1; day <= days; day++) {
         const date = new Date(Date.UTC(year, month - 1, day));
         const weekday = date.getUTCDay(); // 0 = Sunday, 6 = Saturday
-        if (weekday === 0 && day > 1) continue; // Sunday is on Saturday's page
-        if (weekday === 0 && day === 1) {
-            console.warn(`⚠️  ${iso(date)} is a Sunday: its page probably belongs to the previous month's last Saturday. Treated as its own page here.`);
-        }
+        // Sunday is on Saturday's page; a Sunday on the 1st is on the previous month's last page
+        if (weekday === 0) continue;
         const dates = [iso(date)];
-        if (weekday === 6 && day < days) dates.push(iso(new Date(Date.UTC(year, month - 1, day + 1))));
+        // Saturday's page also holds Sunday, even when Sunday is the 1st of the next month
+        if (weekday === 6) dates.push(iso(new Date(Date.UTC(year, month - 1, day + 1))));
         pages.push(dates);
     }
     return pages;
