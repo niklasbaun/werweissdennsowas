@@ -46,6 +46,9 @@ tools/
   seed.js                 Uploads questions to Firestore
   backfill-scores.js      One-time fill of per-period scores from past answers
   remove-emails.js        One-time removal of stored email addresses from user documents
+  export-data.mjs         Read-only Firestore export for the year-in-review
+  analyse.mjs             Year-in-review numbers, awards and CSVs from the export
+  christmas.mjs           Christmas release: checks, merge, deploy, migrations, review
 firestore.rules           Firestore security rules
 android/, ios/            Capacitor native projects
 ```
@@ -112,6 +115,26 @@ node backfill-scores.js
 ```
 
 It recalculates every user's `scores` map from their correct answers, so it is safe to run again.
+
+## Year-in-review
+
+```bash
+cd tools
+node export-data.mjs   # Firestore → export/raw/ (read-only, without emails)
+node analyse.mjs       # → export/results.json, answers.csv, per-person.csv
+```
+
+`tools/excluded.json` lists the display names to leave out, as a JSON array (`[]` for nobody). It is not committed.
+
+`tools/export/` holds player data and is not committed. The metrics are defined in `spec/SPEC-data-export.md`.
+
+## Christmas release
+
+```bash
+cd tools
+node christmas.mjs        # rehearsal: checks, build and dry runs, publishes nothing
+node christmas.mjs --go   # merge to master, deploy, fill period scores, remove emails, year-in-review
+```
 
 ## Adding questions
 
