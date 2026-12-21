@@ -35,3 +35,7 @@ tools/serviceAccountKey.json
 .env
 tools/.env
 tools/scans/
+# Year-in-review export (contains player data)
+tools/export/
+# Player names left out of the year-in-review
+tools/excluded.json
