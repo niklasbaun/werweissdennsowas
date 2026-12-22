@@ -31,7 +31,9 @@ for (const file of ['serviceAccountKey.json', 'excluded.json']) {
 run('git fetch origin');
 if (GO) run('git merge --no-edit origin/master');
 run('npm run lint');
-run('node --test "analysis/*.test.js"', TOOLS);
+// Node 20 doesn't expand globs in --test, so list the files here
+const tests = fs.readdirSync(`${TOOLS}/analysis`).filter(f => f.endsWith('.test.js')).map(f => `analysis/${f}`);
+run(`node --test ${tests.join(' ')}`, TOOLS);
 run('npm run build');
 
 step('2. Push the branch and master');
